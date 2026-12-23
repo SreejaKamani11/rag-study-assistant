@@ -1,0 +1,42 @@
+[
+    {
+        "id": "Q02",
+        "category": "exact_identifier",
+        "answer": "When no index is provided, list.pop() removes and returns the last item in the list.\n\n\nSources:\n[S1] 5.1. More on Lists \nhttps://docs.python.org/3.13/tutorial/datastructures.html#more-on-lists\n[S2] 5.2. The del statement \nhttps://docs.python.org/3.13/tutorial/datastructures.html#the-del-statement"
+    },
+    {
+        "id": "Q04",
+        "category": "exact_identifier",
+        "answer": "Inside a finally clause, the following happens:\n\n- The finally clause will execute as the last task before the try statement completes, regardless of whether an exception occurs.\n- The finally clause runs whether or not the try statement produces an exception.\n- If an exception occurs during the execution of the try clause, the finally clause will execute just prior to the break, continue, or return statement's execution.\n- If a finally clause includes a return statement, the returned value will be the one from the finally clause's return statement, not the value from the try clause's return statement.\n- The finally clause is useful for releasing external resources (such as files or network connections), regardless of whether the use of the resource was successful.\n- If the exception is not handled by an except clause, the exception is re-raised after the finally clause has been executed.\n- If the finally clause executes a break, continue, or return statement, exceptions are not re-raised.\n\n\nSources:\n[S1] 8.7. Defining Clean-up Actions \nhttps://docs.python.org/3.13/tutorial/errors.html#defining-clean-up-actions"
+    },
+    {
+        "id": "Q06",
+        "category": "paraphrased",
+        "answer": "To iterate through a sequence while knowing both the position and the value of each element, you can use the `enumerate()` function. This function allows you to loop over a sequence and retrieve the index and the corresponding value at the same time. Here is how it works based on the provided documentation:\n\n```python\nfor i, v in enumerate([ 'tic' , 'tac' , 'toe' ]):\n    print(i, v)\n```\n\nThis code will output:\n\n```\n0 tic\n1 tac\n2 toe\n```\n\nIn this example, `enumerate()` is used to iterate over a list of strings, and for each iteration, it provides the index `i` and the value `v` of the list element.\n\n\nSources:\n[S1] 5.6. Looping Techniques \nhttps://docs.python.org/3.13/tutorial/datastructures.html#looping-techniques\n[S2] 4.3. The range() Function \nhttps://docs.python.org/3.13/tutorial/controlflow.html#the-range-function\n[S3] 5.1. More on Lists \nhttps://docs.python.org/3.13/tutorial/datastructures.html#more-on-lists"
+    },
+    {
+        "id": "Q08",
+        "category": "paraphrased",
+        "answer": "To open a file so that its existing contents are replaced, you should use the 'w' mode in the mode argument when opening the file. This can be seen in the passage [S1] which states:\n\n\"mode can be 'r' when the file will only be read, 'w' for only writing (an existing file with the same name will be erased), and 'a' opens the file for appending; any data written to the file is automatically added to the end. 'r+' opens the file for both reading and writing.\"\n\nTherefore, to replace the existing contents of a file, you would use the following code:\n\n```python\nf = open('workfile', 'w')\n```\n\n\nSources:\n[S1] 7.2. Reading and Writing Files \nhttps://docs.python.org/3.13/tutorial/inputoutput.html#reading-and-writing-files\n[S2] 8.8. Predefined Clean-up Actions \nhttps://docs.python.org/3.13/tutorial/errors.html#predefined-clean-up-actions\n[S3] 7.2.1. Methods of File Objects \nhttps://docs.python.org/3.13/tutorial/inputoutput.html#methods-of-file-objects\n[S4] 7.2.2. Saving structured data with json \nhttps://docs.python.org/3.13/tutorial/inputoutput.html#saving-structured-data-with-json"
+    },
+    {
+        "id": "Q10",
+        "category": "two_fact",
+        "answer": "Python lists can be used as stacks, where the last element added is the first element retrieved. This is achieved by using the `append()` method to add an item to the top of the stack and the `pop()` method to retrieve an item from the top of the stack. For example:\n\n[S1]\nSection: 5.1.1. Using Lists as Stacks\nPassage: >>> stack = []\n\nFor queues, Python lists are not efficient, as appends and pops from the end of the list are fast, but doing inserts or pops from the beginning is slow. To implement a queue, the `collections.deque` class should be used, which is designed to have fast appends and pops from both ends. For example:\n\n[S2]\nSection: 5.1.2. Using Lists as Queues\nPassage: >>> from collections import deque >>> queue = deque ([ \"Eric\" , \"John\" , \"Michael\" ]) >>> queue . append ( \"Terry\" ) # Terry arrives >>> queue . append ( \"Graham\" ) # Graham arrives\n\nIn summary, Python lists behave as stacks by using `append()` and `pop()` for efficient last-in, first-out (LIFO) operations. However, for a first-in, first-out (FIFO) structure, lists are not efficient, and `collections.deque` should be used instead.\n\n\nSources:\n[S1] 5.1.1. Using Lists as Stacks \nhttps://docs.python.org/3.13/tutorial/datastructures.html#using-lists-as-stacks\n[S2] 5.1.2. Using Lists as Queues \nhttps://docs.python.org/3.13/tutorial/datastructures.html#using-lists-as-queues"
+    },
+    {
+        "id": "Q12",
+        "category": "two_fact",
+        "answer": "A Python set is an unordered collection with no duplicate elements. It can be created using curly braces or the built-in `set()` function. Sets support mathematical operations like union, intersection, difference, and symmetric difference. \n\nTo remove duplicate values, a set can be used. When adding elements to a set, duplicates are automatically ignored. For example, if you have a list with duplicate values, converting it to a set will result in a set with only unique elements. \n\nHere are some properties of a Python set:\n\n- **Unordered**: Sets do not maintain any particular order of elements.\n- **No duplicates**: Sets cannot contain duplicate values. If you add a duplicate value to a set, it will not be added again.\n- **Mathematical operations**: Sets support operations like union, intersection, difference, and symmetric difference, which can be used to manipulate sets.\n\nTo remove duplicates from a list, you can convert the list to a set and then back to a list if needed. For example:\n\n```python\nbasket = {'apple', 'banana', 'apple', 'orange', 'pear', 'banana'}\nprint(basket)  # Output: {'orange', 'banana', 'pear', 'apple'}\n```\n\nIn this example, the set removes the duplicate 'apple' and 'banana' entries, resulting in a set with unique elements.\n\n\nSources:\n[S1] 5.4. Sets \nhttps://docs.python.org/3.13/tutorial/datastructures.html#sets\n[S2] 3.1.3. Lists \nhttps://docs.python.org/3.13/tutorial/introduction.html#lists"
+    },
+    {
+        "id": "Q14",
+        "category": "unanswerable",
+        "answer": "Insufficient relevant evidence in the available documentation."
+    },
+    {
+        "id": "Q16",
+        "category": "unanswerable",
+        "answer": "Insufficient relevant evidence in the available documentation."
+    }
+]

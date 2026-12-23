@@ -1,0 +1,9 @@
+question_id,category,expected_abstention,predicted_abstention,abstention_correct,has_inline_citations,citation_labels_valid,source_count,duplicate_sources,manual_correctness
+Q02,exact_identifier,False,False,True,False,True,2,False,Pending review
+Q04,exact_identifier,False,False,True,False,True,1,False,Pending review
+Q06,paraphrased,False,False,True,False,True,3,False,Pending review
+Q08,paraphrased,False,False,True,True,True,4,False,Pending review
+Q10,two_fact,False,False,True,True,True,2,False,Pending review
+Q12,two_fact,False,False,True,False,True,2,False,Pending review
+Q14,unanswerable,True,True,True,False,True,0,False,Pending review
+Q16,unanswerable,True,True,True,False,True,0,False,Pending review

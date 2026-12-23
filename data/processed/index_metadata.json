@@ -1,0 +1,23 @@
+{
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_dimension": 384,
+    "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "index_A": {
+        "chunk_size": 60,
+        "overlap": 0,
+        "chunk_count": 456,
+        "embedding_shape": [
+            456,
+            384
+        ]
+    },
+    "index_B": {
+        "chunk_size": 120,
+        "overlap": 25,
+        "chunk_count": 282,
+        "embedding_shape": [
+            282,
+            384
+        ]
+    }
+}

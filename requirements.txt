@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+numpy
+pandas
+torch
+sentence-transformers
+rank-bm25
+scikit-learn
+notebook
